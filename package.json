@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "axios": "0.34.0",
+    "axios": "0.36.0",
     "vuejs-logger": "1.5.3"
   }
 }
